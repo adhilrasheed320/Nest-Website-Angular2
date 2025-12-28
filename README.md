@@ -57,3 +57,33 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## ⚙️ Framework Overview
+
+This project is built using **Angular** and follows a **component-based architecture**.
+A **Fake API** is used to simulate backend data and demonstrate how frontend applications handle dynamic content.
+
+### Key Concepts Used
+
+* Angular components
+* Routing between pages
+* Data binding and interpolation
+* Fake API for mock data handling
+
+## 🎨 UI & Styling
+
+* Responsive layout using **Bootstrap**
+* Custom CSS for consistent UI design
+* Reusable navbar and footer components
+
+## 🎯 Learning Outcome
+
+This project helped me understand Angular fundamentals, routing, and working with mock data using a Fake API in a frontend application.
+
+## 👤 Author
+
+**Adhil Rasheed**
+📧 [adhilrasheed320@gmail.com](mailto:adhilrasheed320@gmail.com)
+🔗 [https://www.linkedin.com/](https://www.linkedin.com/)
+
+
